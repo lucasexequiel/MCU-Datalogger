@@ -767,6 +767,298 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DS1337S_:DS1337S_"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -12.7 16.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "DS1337S_"
+				(at -12.7 -19.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "DS1337S_:SOIC127P600X175-8N"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MF" "Maxim Integrated Products"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description_1" "Real Time Clock (RTC) IC Clock/Calendar I2C, 2-Wire Serial 8-SOIC (0.154, 3.90mm Width)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Package" "SOIC-8 Maxim"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/DS1337S+/Maxim+Integrated/view-part/?ref=snap"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MP" "DS1337S+"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/DS1337S+/Maxim+Integrated/view-part/?ref=eda"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "DS1337S__0_0"
+				(rectangle
+					(start -12.7 -15.24)
+					(end 12.7 15.24)
+					(stroke
+						(width 0.41)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "X1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "X2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "~{INTA}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "SQW/~INT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Battery"
 			(pin_numbers
 				(hide yes)
@@ -2078,324 +2370,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "dk_Clock-Timing-Real-Time-Clocks:DS1307_"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -8.89 7.62 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "DS1307_"
-				(at -1.27 -8.89 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "digikey-footprints:DIP-8_W7.62mm"
-				(at 5.08 5.08 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
-				(at 5.08 7.62 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "IC RTC CLK/CALENDAR I2C 8-DIP"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Digi-Key_PN" "DS1307+-ND"
-				(at 5.08 10.16 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "MPN" "DS1307+"
-				(at 5.08 12.7 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Category" "Integrated Circuits (ICs)"
-				(at 5.08 15.24 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Family" "Clock/Timing - Real Time Clocks"
-				(at 5.08 17.78 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "DK_Datasheet_Link" "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
-				(at 5.08 20.32 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "DK_Detail_Page" "/product-detail/en/maxim-integrated/DS1307-/DS1307--ND/956883"
-				(at 5.08 22.86 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description_1" "IC RTC CLK/CALENDAR I2C 8-DIP"
-				(at 5.08 25.4 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "Maxim Integrated"
-				(at 5.08 27.94 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Status" "Active"
-				(at 5.08 30.48 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "DS1307+-ND"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "DS1307__0_1"
-				(rectangle
-					(start -8.89 6.35)
-					(end 8.89 -7.62)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "DS1307__1_1"
-				(pin bidirectional line
-					(at -12.7 2.54 0)
-					(length 3.81)
-					(name "SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 0 0)
-					(length 3.81)
-					(name "SCL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -2.54 0)
-					(length 3.81)
-					(name "X1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -5.08 0)
-					(length 3.81)
-					(name "X2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 10.16 270)
-					(length 3.81)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -11.43 90)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 3.81)
-					(name "VBAT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -2.54 180)
-					(length 3.81)
-					(name "SQW/OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 194.31 111.76 0)
+		(at 59.69 139.7 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2404,25 +2382,23 @@
 		(fields_autoplaced yes)
 		(uuid "019895e2-0ba9-4af6-86f8-2f536108b294")
 		(property "Reference" "R6"
-			(at 196.85 110.4899 0)
+			(at 59.69 133.35 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R"
-			(at 196.85 113.0299 0)
+			(at 59.69 135.89 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 192.532 111.76 90)
+			(at 59.69 141.478 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2431,7 +2407,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 194.31 111.76 0)
+			(at 59.69 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2440,7 +2416,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 194.31 111.76 0)
+			(at 59.69 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2465,7 +2441,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 157.48 113.03 0)
+		(at 81.28 180.34 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2474,25 +2450,23 @@
 		(fields_autoplaced yes)
 		(uuid "0e233aa5-f763-47df-b699-baad9ce7e359")
 		(property "Reference" "R3"
-			(at 160.02 111.7599 0)
+			(at 81.28 173.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R"
-			(at 160.02 114.2999 0)
+			(at 81.28 176.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 155.702 113.03 90)
+			(at 81.28 182.118 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2501,7 +2475,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 157.48 113.03 0)
+			(at 81.28 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2510,7 +2484,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 157.48 113.03 0)
+			(at 81.28 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2535,7 +2509,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 133.35 69.85 0)
+		(at 171.45 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2544,7 +2518,7 @@
 		(fields_autoplaced yes)
 		(uuid "2dd86550-655c-4459-840b-318342ea0dfb")
 		(property "Reference" "C1"
-			(at 137.16 68.5799 0)
+			(at 175.26 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2553,7 +2527,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 137.16 71.1199 0)
+			(at 175.26 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2562,7 +2536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.3152 73.66 0)
+			(at 172.4152 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2571,7 +2545,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 133.35 69.85 0)
+			(at 171.45 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2580,7 +2554,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 133.35 69.85 0)
+			(at 171.45 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2605,7 +2579,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 176.53 91.44 0)
+		(at 213.36 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2614,7 +2588,7 @@
 		(fields_autoplaced yes)
 		(uuid "3453f817-e536-498a-9b10-e5249731d897")
 		(property "Reference" "U2"
-			(at 178.6733 81.28 0)
+			(at 215.5033 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2623,7 +2597,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 178.6733 83.82 0)
+			(at 215.5033 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2632,7 +2606,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 91.44 0)
+			(at 213.36 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2641,7 +2615,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 176.53 91.44 0)
+			(at 213.36 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2650,7 +2624,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 176.53 91.44 0)
+			(at 213.36 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2693,7 +2667,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 236.22 95.25 0)
+		(at 254 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2702,7 +2676,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a8b1385-632f-48f0-abdd-d82b56c4a3d6")
 		(property "Reference" "H2"
-			(at 238.76 93.9799 0)
+			(at 256.54 132.0799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2711,7 +2685,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 238.76 96.5199 0)
+			(at 256.54 134.6199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2720,7 +2694,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 95.25 0)
+			(at 254 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2729,7 +2703,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 236.22 95.25 0)
+			(at 254 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2738,7 +2712,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 236.22 95.25 0)
+			(at 254 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2757,7 +2731,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 218.44 95.25 0)
+		(at 254 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2766,7 +2740,7 @@
 		(fields_autoplaced yes)
 		(uuid "3bd609fd-95df-424a-a32b-0fa22c2b4edf")
 		(property "Reference" "H1"
-			(at 220.98 93.9799 0)
+			(at 256.54 125.7299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2775,7 +2749,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 220.98 96.5199 0)
+			(at 256.54 128.2699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2784,7 +2758,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 95.25 0)
+			(at 254 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2793,7 +2767,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 218.44 95.25 0)
+			(at 254 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2802,7 +2776,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 218.44 95.25 0)
+			(at 254 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2821,7 +2795,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 190.5 73.66 0)
+		(at 139.7 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2830,7 +2804,7 @@
 		(fields_autoplaced yes)
 		(uuid "4080a7a7-48b7-456b-bb5f-b391feee191d")
 		(property "Reference" "C5"
-			(at 194.31 71.5009 0)
+			(at 143.51 135.0009 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2839,7 +2813,7 @@
 			)
 		)
 		(property "Value" "C_Polarized"
-			(at 194.31 74.0409 0)
+			(at 143.51 137.5409 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2848,7 +2822,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.4652 77.47 0)
+			(at 140.6652 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2857,7 +2831,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 190.5 73.66 0)
+			(at 139.7 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2866,7 +2840,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 190.5 73.66 0)
+			(at 139.7 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2891,7 +2865,7 @@
 	)
 	(symbol
 		(lib_id "ATMEGA328P-AU:ATMEGA328P-AU")
-		(at 44.45 121.92 0)
+		(at 111.76 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2900,7 +2874,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a4bab6b-136d-42c8-9e73-4dea9e8f316e")
 		(property "Reference" "U4"
-			(at 44.45 88.9 0)
+			(at 111.76 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2908,7 +2882,7 @@
 			)
 		)
 		(property "Value" "ATMEGA328P-AU"
-			(at 44.45 91.44 0)
+			(at 111.76 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2916,7 +2890,7 @@
 			)
 		)
 		(property "Footprint" "ATMEGA328P-AU:QFP80P900X900X120-32N"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2926,7 +2900,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2935,7 +2909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2944,7 +2918,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "ATMEGA328P-AU-ND"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2954,7 +2928,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ATMEGA328P-AU/Microchip+Technology/view-part/?ref=snap"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2964,7 +2938,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.20mm"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2974,7 +2948,7 @@
 			)
 		)
 		(property "Package" "TQFP-32 Microchip"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2984,7 +2958,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/ATMEGA328P-AU/Microchip+Technology/view-part/?ref=eda"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2994,7 +2968,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3004,7 +2978,7 @@
 			)
 		)
 		(property "PARTREV" "8271A"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3014,7 +2988,7 @@
 			)
 		)
 		(property "MF" "Microchip Technology"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3024,7 +2998,7 @@
 			)
 		)
 		(property "MP" "ATMEGA328P-AU"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3034,7 +3008,7 @@
 			)
 		)
 		(property "Description_1" "AVR AVR® ATmega Microcontroller IC 8-Bit 20MHz 32KB (16K x 16) FLASH 32-TQFP (7x7)"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3044,7 +3018,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Microchip"
-			(at 44.45 121.92 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3160,7 +3134,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 219.71 58.42 0)
+		(at 82.55 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3169,7 +3143,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d2af8de-11d1-4ce2-9899-101c3f7e6272")
 		(property "Reference" "Y1"
-			(at 219.71 50.8 0)
+			(at 82.55 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3177,7 +3151,7 @@
 			)
 		)
 		(property "Value" "Crystal"
-			(at 219.71 53.34 0)
+			(at 82.55 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3185,7 +3159,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 58.42 0)
+			(at 82.55 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3194,7 +3168,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 219.71 58.42 0)
+			(at 82.55 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3203,7 +3177,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 219.71 58.42 0)
+			(at 82.55 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3227,186 +3201,8 @@
 		)
 	)
 	(symbol
-		(lib_id "dk_Clock-Timing-Real-Time-Clocks:DS1307_")
-		(at 86.36 97.79 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "53366553-bdae-414a-b74f-e76123fc75c4")
-		(property "Reference" "U3"
-			(at 101.6 93.9098 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "DS1307_"
-			(at 101.6 96.4498 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "digikey-footprints:DIP-8_W7.62mm"
-			(at 91.44 92.71 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
-			(at 91.44 90.17 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "IC RTC CLK/CALENDAR I2C 8-DIP"
-			(at 86.36 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Digi-Key_PN" "DS1307+-ND"
-			(at 91.44 87.63 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "MPN" "DS1307+"
-			(at 91.44 85.09 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Category" "Integrated Circuits (ICs)"
-			(at 91.44 82.55 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Family" "Clock/Timing - Real Time Clocks"
-			(at 91.44 80.01 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "DK_Datasheet_Link" "https://datasheets.maximintegrated.com/en/ds/DS1307.pdf"
-			(at 91.44 77.47 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "DK_Detail_Page" "/product-detail/en/maxim-integrated/DS1307-/DS1307--ND/956883"
-			(at 91.44 74.93 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "IC RTC CLK/CALENDAR I2C 8-DIP"
-			(at 91.44 72.39 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Maxim Integrated"
-			(at 91.44 69.85 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Status" "Active"
-			(at 91.44 67.31 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(pin "5"
-			(uuid "56b0d361-9752-4474-bbea-9ddad94f01ac")
-		)
-		(pin "4"
-			(uuid "f31af167-6345-4591-ac55-0e78dccb493a")
-		)
-		(pin "7"
-			(uuid "77b475ae-1efe-45d8-bafd-ee8140405b64")
-		)
-		(pin "6"
-			(uuid "6ef39daa-04b9-4434-8d7e-5b060ddfc888")
-		)
-		(pin "1"
-			(uuid "eccf7d10-91c8-4030-a9cb-b6cdc51ebcac")
-		)
-		(pin "2"
-			(uuid "0dd47af5-3b0c-4bf7-a9b9-2a7162d3f827")
-		)
-		(pin "8"
-			(uuid "2a77092f-fa23-4db5-9128-6e66910fa759")
-		)
-		(pin "3"
-			(uuid "d5e67a6c-ed86-415b-bea2-051b0ff6733e")
-		)
-		(instances
-			(project ""
-				(path "/eeb8a0b0-7233-4dfd-9652-e310a4c973ca"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Battery")
-		(at 179.07 44.45 0)
+		(at 158.75 138.43 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3415,7 +3211,7 @@
 		(fields_autoplaced yes)
 		(uuid "55e34343-a43c-4ae1-af90-0f76b1ad7884")
 		(property "Reference" "BT1"
-			(at 182.88 42.6084 0)
+			(at 162.56 136.5884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3424,7 +3220,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 182.88 45.1484 0)
+			(at 162.56 139.1284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3433,7 +3229,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 42.926 90)
+			(at 158.75 136.906 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3442,7 +3238,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 179.07 42.926 90)
+			(at 158.75 136.906 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3451,7 +3247,7 @@
 			)
 		)
 		(property "Description" "Multiple-cell battery"
-			(at 179.07 44.45 0)
+			(at 158.75 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3476,7 +3272,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 137.16 114.3 0)
+		(at 147.32 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3485,7 +3281,7 @@
 		(fields_autoplaced yes)
 		(uuid "60a4d16b-9c92-466b-937d-c2dada439e04")
 		(property "Reference" "R1"
-			(at 139.7 113.0299 0)
+			(at 149.86 36.8299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3494,7 +3290,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 139.7 115.5699 0)
+			(at 149.86 39.3699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3503,7 +3299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.382 114.3 90)
+			(at 145.542 38.1 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3512,7 +3308,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 137.16 114.3 0)
+			(at 147.32 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3521,7 +3317,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 137.16 114.3 0)
+			(at 147.32 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3546,7 +3342,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 146.05 69.85 0)
+		(at 60.96 168.91 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3555,7 +3351,7 @@
 		(fields_autoplaced yes)
 		(uuid "656e2281-7341-4ca3-8ac3-d788f9b5e052")
 		(property "Reference" "C2"
-			(at 149.86 68.5799 0)
+			(at 64.77 167.6399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3564,7 +3360,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 149.86 71.1199 0)
+			(at 64.77 170.1799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3573,7 +3369,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.0152 73.66 0)
+			(at 61.9252 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3582,7 +3378,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 69.85 0)
+			(at 60.96 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3591,7 +3387,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 146.05 69.85 0)
+			(at 60.96 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3616,7 +3412,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 148.59 113.03 0)
+		(at 158.75 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3625,7 +3421,7 @@
 		(fields_autoplaced yes)
 		(uuid "7278e543-eb21-4bfc-9424-1ec114e8d335")
 		(property "Reference" "R2"
-			(at 151.13 111.7599 0)
+			(at 161.29 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3634,7 +3430,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 151.13 114.2999 0)
+			(at 161.29 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3643,7 +3439,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.812 113.03 90)
+			(at 156.972 36.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3652,7 +3448,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 148.59 113.03 0)
+			(at 158.75 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3661,7 +3457,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 148.59 113.03 0)
+			(at 158.75 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3685,8 +3481,175 @@
 		)
 	)
 	(symbol
+		(lib_id "DS1337S_:DS1337S_")
+		(at 114.3 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "88bd7bfa-d472-4dd2-974c-d46f764e6e9f")
+		(property "Reference" "U5"
+			(at 114.3 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DS1337S_"
+			(at 114.3 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DS1337S_:SOIC127P600X175-8N"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MF" "Maxim Integrated Products"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description_1" "Real Time Clock (RTC) IC Clock/Calendar I2C, 2-Wire Serial 8-SOIC (0.154, 3.90mm Width)"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Package" "SOIC-8 Maxim"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Price" "None"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/DS1337S+/Maxim+Integrated/view-part/?ref=snap"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MP" "DS1337S+"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/DS1337S+/Maxim+Integrated/view-part/?ref=eda"
+			(at 114.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "3c9dd01a-24d2-4957-88be-d08d1d33f549")
+		)
+		(pin "5"
+			(uuid "e1ab26f2-b4d8-4406-a034-92c1ef50e944")
+		)
+		(pin "2"
+			(uuid "578cc8f9-6abc-4f25-a026-e84488fe39e0")
+		)
+		(pin "1"
+			(uuid "a3c67d7f-2a8c-458f-8f32-5f6c52cc35b8")
+		)
+		(pin "8"
+			(uuid "f88aa28a-b204-45e8-9f23-edb6445ed0f0")
+		)
+		(pin "4"
+			(uuid "f1189bb8-1e0e-4931-a2a9-2c9972294264")
+		)
+		(pin "3"
+			(uuid "7598d130-1de6-450e-bc16-c8800c57c21a")
+		)
+		(pin "7"
+			(uuid "23933a3a-8dfe-46ed-8aa2-769a9ec81f49")
+		)
+		(instances
+			(project ""
+				(path "/eeb8a0b0-7233-4dfd-9652-e310a4c973ca"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 161.29 71.12 0)
+		(at 76.2 170.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3695,7 +3658,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ee44b8b-f00f-4416-9c60-411b155ffd99")
 		(property "Reference" "C3"
-			(at 165.1 69.8499 0)
+			(at 80.01 168.9099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3704,7 +3667,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 165.1 72.3899 0)
+			(at 80.01 171.4499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3713,7 +3676,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.2552 74.93 0)
+			(at 77.1652 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3722,7 +3685,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 161.29 71.12 0)
+			(at 76.2 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3731,7 +3694,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 161.29 71.12 0)
+			(at 76.2 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3756,7 +3719,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 208.28 109.22 0)
+		(at 139.7 162.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3765,7 +3728,7 @@
 		(fields_autoplaced yes)
 		(uuid "97a8272e-598f-4467-a1b2-38f72d26af08")
 		(property "Reference" "R7"
-			(at 210.82 107.9499 0)
+			(at 142.24 161.2899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3774,7 +3737,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 210.82 110.4899 0)
+			(at 142.24 163.8299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3783,7 +3746,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 206.502 109.22 90)
+			(at 137.922 162.56 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3792,7 +3755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 208.28 109.22 0)
+			(at 139.7 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3801,7 +3764,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 208.28 109.22 0)
+			(at 139.7 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3826,7 +3789,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 181.61 111.76 0)
+		(at 210.82 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3835,7 +3798,7 @@
 		(fields_autoplaced yes)
 		(uuid "a16282d2-e999-411a-a07f-3d95a8ded374")
 		(property "Reference" "R5"
-			(at 184.15 110.4899 0)
+			(at 213.36 59.6899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3844,7 +3807,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 184.15 113.0299 0)
+			(at 213.36 62.2299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3853,7 +3816,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.832 111.76 90)
+			(at 209.042 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3862,7 +3825,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 181.61 111.76 0)
+			(at 210.82 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3871,7 +3834,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 181.61 111.76 0)
+			(at 210.82 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3896,7 +3859,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 168.91 110.49 0)
+		(at 198.12 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3905,7 +3868,7 @@
 		(fields_autoplaced yes)
 		(uuid "a614a6c8-4814-4b3b-bb84-39ae166955fe")
 		(property "Reference" "R4"
-			(at 171.45 109.2199 0)
+			(at 200.66 58.4199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3914,7 +3877,7 @@
 			)
 		)
 		(property "Value" "R"
-			(at 171.45 111.7599 0)
+			(at 200.66 60.9599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3923,7 +3886,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.132 110.49 90)
+			(at 196.342 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3932,7 +3895,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 168.91 110.49 0)
+			(at 198.12 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3941,7 +3904,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 168.91 110.49 0)
+			(at 198.12 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3966,7 +3929,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 121.92 45.72 0)
+		(at 74.93 139.7 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3975,7 +3938,7 @@
 		(fields_autoplaced yes)
 		(uuid "b0d64b7b-7d30-420c-b7d6-dcfcf2103a4a")
 		(property "Reference" "D1"
-			(at 120.3325 39.37 0)
+			(at 73.3425 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3983,7 +3946,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 120.3325 41.91 0)
+			(at 73.3425 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3991,7 +3954,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 45.72 0)
+			(at 74.93 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4000,7 +3963,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 121.92 45.72 0)
+			(at 74.93 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4009,7 +3972,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 121.92 45.72 0)
+			(at 74.93 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4018,7 +3981,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 121.92 45.72 0)
+			(at 74.93 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4043,7 +4006,7 @@
 	)
 	(symbol
 		(lib_id "Memory_EEPROM:24LC1025")
-		(at 149.86 91.44 0)
+		(at 186.69 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4052,7 +4015,7 @@
 		(fields_autoplaced yes)
 		(uuid "b153b6da-1a9a-442f-8b53-38f63f66a52b")
 		(property "Reference" "U1"
-			(at 152.0033 81.28 0)
+			(at 188.8333 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4061,7 +4024,7 @@
 			)
 		)
 		(property "Value" "24LC1025"
-			(at 152.0033 83.82 0)
+			(at 188.8333 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4070,7 +4033,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 91.44 0)
+			(at 186.69 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4079,7 +4042,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21941B.pdf"
-			(at 149.86 91.44 0)
+			(at 186.69 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4088,7 +4051,7 @@
 			)
 		)
 		(property "Description" "I2C Serial EEPROM, 1024Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 149.86 91.44 0)
+			(at 186.69 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4131,7 +4094,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 240.03 104.14 0)
+		(at 254 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -4140,7 +4103,7 @@
 		(fields_autoplaced yes)
 		(uuid "b607bd1d-949f-4e56-b401-c455f0c43181")
 		(property "Reference" "H4"
-			(at 242.57 102.8699 0)
+			(at 256.54 144.7799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4149,7 +4112,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 242.57 105.4099 0)
+			(at 256.54 147.3199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4158,7 +4121,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 104.14 0)
+			(at 254 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4167,7 +4130,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 240.03 104.14 0)
+			(at 254 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4176,7 +4139,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 240.03 104.14 0)
+			(at 254 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4195,7 +4158,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 232.41 57.15 0)
+		(at 76.2 153.67 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4204,23 +4167,25 @@
 		(fields_autoplaced yes)
 		(uuid "c2262188-b973-448f-afd5-66bee425ec94")
 		(property "Reference" "Y2"
-			(at 232.41 49.53 0)
+			(at 80.01 152.3999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Crystal"
-			(at 232.41 52.07 0)
+			(at 80.01 154.9399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 57.15 0)
+			(at 76.2 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4229,7 +4194,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 232.41 57.15 0)
+			(at 76.2 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4238,7 +4203,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 232.41 57.15 0)
+			(at 76.2 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4263,7 +4228,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 219.71 104.14 0)
+		(at 254 139.7 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -4272,7 +4237,7 @@
 		(fields_autoplaced yes)
 		(uuid "cbba90dc-dc99-401c-ada3-d90b6c84fe41")
 		(property "Reference" "H3"
-			(at 222.25 102.8699 0)
+			(at 256.54 138.4299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4281,7 +4246,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 222.25 105.4099 0)
+			(at 256.54 140.9699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4290,7 +4255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 104.14 0)
+			(at 254 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4299,7 +4264,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 219.71 104.14 0)
+			(at 254 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4308,7 +4273,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 219.71 104.14 0)
+			(at 254 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4327,7 +4292,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 135.89 45.72 0)
+		(at 139.7 149.86 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4336,23 +4301,25 @@
 		(fields_autoplaced yes)
 		(uuid "cfb1bfb8-5ce0-4ef4-8372-5c7dd253688f")
 		(property "Reference" "D2"
-			(at 134.3025 39.37 0)
+			(at 143.51 150.1774 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 134.3025 41.91 0)
+			(at 143.51 152.7174 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 45.72 0)
+			(at 139.7 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4361,7 +4328,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 135.89 45.72 0)
+			(at 139.7 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4370,7 +4337,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 135.89 45.72 0)
+			(at 139.7 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4379,7 +4346,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 135.89 45.72 0)
+			(at 139.7 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4404,7 +4371,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 175.26 73.66 0)
+		(at 59.69 153.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4413,7 +4380,7 @@
 		(fields_autoplaced yes)
 		(uuid "deadd3c5-0499-4c46-a1c5-e77f88985022")
 		(property "Reference" "C4"
-			(at 179.07 72.3899 0)
+			(at 63.5 152.3999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4422,7 +4389,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 179.07 74.9299 0)
+			(at 63.5 154.9399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4431,7 +4398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.2252 77.47 0)
+			(at 60.6552 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4440,7 +4407,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 175.26 73.66 0)
+			(at 59.69 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4449,7 +4416,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 175.26 73.66 0)
+			(at 59.69 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4473,7 +4440,7 @@
 		)
 	)
 	(sheet
-		(at 189.865 126.365)
+		(at 191.135 133.35)
 		(size 25.4 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4489,7 +4456,7 @@
 		)
 		(uuid "800074e9-fcd3-413a-8398-7ce92d47ef2a")
 		(property "Sheetname" "Connectors"
-			(at 189.865 125.6534 0)
+			(at 191.135 132.6384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4498,7 +4465,7 @@
 			)
 		)
 		(property "Sheetfile" "Connectors.kicad_sch"
-			(at 189.865 152.3496 0)
+			(at 191.135 159.3346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
