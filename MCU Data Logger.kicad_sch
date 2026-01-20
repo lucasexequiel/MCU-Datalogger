@@ -2373,7 +2373,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 59.69 139.7 90)
+		(at 54.61 179.07 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2382,15 +2382,15 @@
 		(fields_autoplaced yes)
 		(uuid "019895e2-0ba9-4af6-86f8-2f536108b294")
 		(property "Reference" "R6"
-			(at 59.69 133.35 90)
+			(at 54.61 172.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "R"
-			(at 59.69 135.89 90)
+		(property "Value" "10K"
+			(at 54.61 175.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2398,7 +2398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 141.478 90)
+			(at 54.61 180.848 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2407,7 +2407,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 59.69 139.7 0)
+			(at 54.61 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2416,12 +2416,20 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 59.69 139.7 0)
+			(at 54.61 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 54.61 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2441,7 +2449,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 81.28 180.34 90)
+		(at 148.59 90.17 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2450,15 +2458,15 @@
 		(fields_autoplaced yes)
 		(uuid "0e233aa5-f763-47df-b699-baad9ce7e359")
 		(property "Reference" "R3"
-			(at 81.28 173.99 90)
+			(at 148.59 83.82 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "R"
-			(at 81.28 176.53 90)
+		(property "Value" "4.7K"
+			(at 148.59 86.36 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2466,7 +2474,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 182.118 90)
+			(at 148.59 91.948 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2475,7 +2483,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 180.34 0)
+			(at 148.59 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2484,12 +2492,20 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 81.28 180.34 0)
+			(at 148.59 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 148.59 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2526,7 +2542,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 175.26 38.0999 0)
 			(effects
 				(font
@@ -2560,6 +2576,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 171.45 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2812,7 +2836,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100nF"
 			(at 143.51 137.5409 0)
 			(effects
 				(font
@@ -2846,6 +2870,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 139.7 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3150,7 +3182,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "32.768 KHz"
 			(at 82.55 44.45 0)
 			(effects
 				(font
@@ -3183,6 +3215,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 82.55 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3289,7 +3329,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 149.86 39.3699 0)
 			(effects
 				(font
@@ -3325,6 +3365,14 @@
 				(hide yes)
 			)
 		)
+		(property "Propósito" ""
+			(at 147.32 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "22b3b1c2-cd65-44e0-9900-f028433761d9")
 		)
@@ -3342,7 +3390,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 60.96 168.91 0)
+		(at 54.61 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3351,7 +3399,7 @@
 		(fields_autoplaced yes)
 		(uuid "656e2281-7341-4ca3-8ac3-d788f9b5e052")
 		(property "Reference" "C2"
-			(at 64.77 167.6399 0)
+			(at 58.42 156.2099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3359,8 +3407,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 64.77 170.1799 0)
+		(property "Value" "22pF"
+			(at 58.42 158.7499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3369,7 +3417,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 61.9252 172.72 0)
+			(at 55.5752 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3378,7 +3426,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 60.96 168.91 0)
+			(at 54.61 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3387,12 +3435,20 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 60.96 168.91 0)
+			(at 54.61 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 54.61 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3429,7 +3485,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 161.29 38.0999 0)
 			(effects
 				(font
@@ -3463,6 +3519,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 158.75 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3666,7 +3730,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 80.01 171.4499 0)
 			(effects
 				(font
@@ -3702,6 +3766,14 @@
 				(hide yes)
 			)
 		)
+		(property "Propósito" ""
+			(at 76.2 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13d19102-639b-486f-8657-94be671d7f59")
 		)
@@ -3719,7 +3791,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 162.56 0)
+		(at 139.7 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3728,15 +3800,6 @@
 		(fields_autoplaced yes)
 		(uuid "97a8272e-598f-4467-a1b2-38f72d26af08")
 		(property "Reference" "R7"
-			(at 142.24 161.2899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
 			(at 142.24 163.8299 0)
 			(effects
 				(font
@@ -3745,8 +3808,17 @@
 				(justify left)
 			)
 		)
+		(property "Value" "330"
+			(at 142.24 166.3699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" ""
-			(at 137.922 162.56 90)
+			(at 137.922 165.1 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3755,7 +3827,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 139.7 162.56 0)
+			(at 139.7 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3764,12 +3836,20 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 139.7 162.56 0)
+			(at 139.7 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 139.7 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3789,7 +3869,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 210.82 60.96 0)
+		(at 46.99 148.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3798,7 +3878,7 @@
 		(fields_autoplaced yes)
 		(uuid "a16282d2-e999-411a-a07f-3d95a8ded374")
 		(property "Reference" "R5"
-			(at 213.36 59.6899 0)
+			(at 49.53 147.3199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3806,8 +3886,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 213.36 62.2299 0)
+		(property "Value" "330"
+			(at 49.53 149.8599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3816,7 +3896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.042 60.96 90)
+			(at 45.212 148.59 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3825,7 +3905,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 210.82 60.96 0)
+			(at 46.99 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3834,12 +3914,20 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 210.82 60.96 0)
+			(at 46.99 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 46.99 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3859,7 +3947,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 59.69 0)
+		(at 152.4 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3868,7 +3956,7 @@
 		(fields_autoplaced yes)
 		(uuid "a614a6c8-4814-4b3b-bb84-39ae166955fe")
 		(property "Reference" "R4"
-			(at 200.66 58.4199 0)
+			(at 154.94 99.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3876,8 +3964,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 200.66 60.9599 0)
+		(property "Value" "4.7K"
+			(at 154.94 101.5999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3886,7 +3974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.342 59.69 90)
+			(at 150.622 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3895,7 +3983,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 198.12 59.69 0)
+			(at 152.4 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3904,12 +3992,20 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 198.12 59.69 0)
+			(at 152.4 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 152.4 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4175,7 +4271,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16 MHz"
 			(at 80.01 154.9399 90)
 			(effects
 				(font
@@ -4209,6 +4305,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 76.2 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4371,7 +4475,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 59.69 153.67 0)
+		(at 48.26 138.43 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4380,25 +4484,23 @@
 		(fields_autoplaced yes)
 		(uuid "deadd3c5-0499-4c46-a1c5-e77f88985022")
 		(property "Reference" "C4"
-			(at 63.5 152.3999 0)
+			(at 48.26 130.81 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 63.5 154.9399 0)
+		(property "Value" "0.1uF"
+			(at 48.26 133.35 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 60.6552 157.48 0)
+			(at 52.07 137.4648 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4407,7 +4509,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 59.69 153.67 0)
+			(at 48.26 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4416,12 +4518,20 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 59.69 153.67 0)
+			(at 48.26 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Propósito" ""
+			(at 48.26 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
