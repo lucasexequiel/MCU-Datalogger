@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "5116f922-7930-4c8c-a8e8-719db0e8775a")
+	(uuid "0371e33e-1a13-4fdb-96f4-9a6a427038bb")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -959,6 +959,259 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "D3"
+		(shape bidirectional)
+		(at 138.43 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "05d73b38-024c-42b8-a533-5747ab6435c2")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 162.56 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11d8dd8c-4668-442e-b780-6df3794432ad")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 138.43 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f3f8a7f-cd1e-4877-b3e3-c2e56518bb08")
+	)
+	(hierarchical_label "RX"
+		(shape input)
+		(at 162.56 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30f6a9fc-3e65-4720-ba14-537b98b4056a")
+	)
+	(hierarchical_label "MOSI"
+		(shape input)
+		(at 176.53 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35007c43-a490-4b6a-b5e1-415b52929458")
+	)
+	(hierarchical_label "D2"
+		(shape bidirectional)
+		(at 138.43 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "37cb631e-12e1-4904-8aa6-335d639181ab")
+	)
+	(hierarchical_label "D5"
+		(shape bidirectional)
+		(at 138.43 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "38cab7ca-9de3-469a-9e82-338c23ef8d95")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 138.43 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56ddd943-89b4-4bd5-b169-8bf55661d593")
+	)
+	(hierarchical_label "D6"
+		(shape bidirectional)
+		(at 138.43 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "576a9a18-2e86-4d1d-bdcc-3f219716b80c")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 162.56 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d9a66e4-9d22-4af7-aacc-f4aafaeb7d28")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 138.43 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "90111ab5-9f6b-4520-b20d-4ac51933d5c5")
+	)
+	(hierarchical_label "D4"
+		(shape bidirectional)
+		(at 138.43 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "993ea321-5547-482c-aaa9-58f6117e0bf9")
+	)
+	(hierarchical_label "MISO"
+		(shape output)
+		(at 163.83 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a316b8c0-77c0-4183-97f7-be87eb724a6f")
+	)
+	(hierarchical_label "D7"
+		(shape bidirectional)
+		(at 138.43 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a51f771d-d406-4431-9a23-4832c696efc2")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 176.53 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a844f57f-8a34-4294-8bd6-2ce6e0772092")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 138.43 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ab0e0e70-dd03-454e-b750-dc418dab6380")
+	)
+	(hierarchical_label "TX"
+		(shape output)
+		(at 162.56 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b8c03e77-2529-4894-a3c8-74d6dd978464")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 163.83 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cfcd3940-fdbb-4317-aba8-7d0b91ceab24")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 138.43 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d597a713-884e-4da8-9add-0f53190cea67")
+	)
+	(hierarchical_label "RESET"
+		(shape passive)
+		(at 163.83 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2366ab3-a2f5-4289-aa1f-f1563cef88ca")
+	)
+	(hierarchical_label "D8"
+		(shape bidirectional)
+		(at 138.43 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e8b6ab88-bdf4-4028-8292-b3776c20f552")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 176.53 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eebb6ffa-bc91-4701-8b7d-aed080a1b61c")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 138.43 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6a2b21a-10db-4213-a630-22edf599b136")
+	)
 	(symbol
 		(lib_id "Connector:Conn_01x09_Pin")
 		(at 133.35 109.22 0)
@@ -968,7 +1221,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3a805f98-3bb4-42e0-a1b0-03f8c7a36a73")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 133.985 93.98 0)
 			(effects
 				(font
@@ -1012,7 +1265,7 @@
 			)
 		)
 		(property "Propósito" "GPIO"
-			(at 135.89 121.92 0)
+			(at 135.89 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1049,7 +1302,7 @@
 		(instances
 			(project ""
 				(path "/eeb8a0b0-7233-4dfd-9652-e310a4c973ca/800074e9-fcd3-413a-8398-7ce92d47ef2a"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -1145,7 +1398,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e1662d50-d7e8-4d33-8722-766c4052d73f")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 160.02 66.04 0)
 			(effects
 				(font
@@ -1211,7 +1464,7 @@
 		(instances
 			(project "MCU Data Logger"
 				(path "/eeb8a0b0-7233-4dfd-9652-e310a4c973ca/800074e9-fcd3-413a-8398-7ce92d47ef2a"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1270,7 +1523,7 @@
 			)
 		)
 		(property "Propósito" "ICSP"
-			(at 170.18 111.76 0)
+			(at 170.18 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
