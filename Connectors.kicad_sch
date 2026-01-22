@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "ad4ce446-cf32-4ad2-add1-02eeb95a9f24")
+	(uuid "e9770af1-be79-45b6-ae96-0cb76dcc8fb0")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
