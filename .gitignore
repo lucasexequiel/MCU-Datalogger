@@ -1,11 +1,47 @@
-# KiCad backups and cache
+# =========================
+# KiCad - Backups y cache
+# =========================
+
+# Carpeta de backups (tu caso)
+2_Layer_MCU_Datalogger_Gerbers/MCU Data Logger-backups/
+
+# Cache de footprint info (KiCad)
+fp-info-cache
+
+# (Opcional pero recomendado) cualquier carpeta "backups" de KiCad
+*backups*/
+*-backups/
+
+# =========================
+# KiCad - temporales comunes
+# =========================
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
 *.bak
 *.tmp
-*.kicad_prl
-sym-lib-table-bak
-fp-lib-table-bak
+*.bck
 
-# OS / editor junk
-.DS_Store
-Thumbs.db
-__pycache__/
+# =========================
+# (Opcional) Gerbers / Outputs
+# =========================
+# Si NO querés subir gerbers al repo:
+2_Layer_MCU_Datalogger_Gerbers/
+*.gbr
+*.drl
+*.gko
+*.gm1
+*.gml
+*.gtl
+*.gbl
+*.gts
+*.gbs
+*.gto
+*.gbo
+*.g2l
+*.g3l
+*.g2
+*.g3
+*.zip
+4_Layer_MCU_Datalogger_Gerbers/*
