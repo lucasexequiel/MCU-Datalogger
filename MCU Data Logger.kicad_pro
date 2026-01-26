@@ -518,6 +518,62 @@
       {
         "netclass": "Power",
         "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/ABC123"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SCK"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SDA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/MOSI"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/MISO"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/RESET"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/RX"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/TX"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/D2"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/D3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/D4"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/D5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/D6"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/D7"
       }
     ]
   },
@@ -526,7 +582,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "MCU_Datalogger_Gerbers/",
+      "plot": "4_Layer_MCU_Datalogger_Gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
