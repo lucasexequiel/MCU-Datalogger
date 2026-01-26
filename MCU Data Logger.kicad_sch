@@ -4476,6 +4476,16 @@
 		)
 		(uuid "da604707-1f02-4c54-b9fd-c8400adc617d")
 	)
+	(label "ABC123"
+		(at 181.61 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db347db3-755b-4ec3-9151-218de733de27")
+	)
 	(label "Vcc"
 		(at 73.66 125.73 90)
 		(effects

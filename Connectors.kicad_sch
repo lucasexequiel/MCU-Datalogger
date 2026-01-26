@@ -2,7 +2,11 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
+<<<<<<< HEAD
 	(uuid "6cb45bf7-eb68-40bf-9b21-1ae396e1bd30")
+=======
+	(uuid "e389720d-036c-4300-aaf7-946f907306a8")
+>>>>>>> main
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"

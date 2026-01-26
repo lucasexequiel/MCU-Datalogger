@@ -2,8 +2,12 @@
 # KiCad - Backups y cache
 # =========================
 
+.DS_Store
+
 # Carpeta de backups (tu caso)
-2_Layer_MCU_Datalogger_Gerbers/MCU Data Logger-backups/
+2_Layer_MCU_Datalogger_Gerbers/*
+MCU Data Logger-backups/*
+4_Layer_MCU_Datalogger_Gerbers/*
 
 # Cache de footprint info (KiCad)
 fp-info-cache
@@ -44,4 +48,3 @@ fp-info-cache
 *.g2
 *.g3
 *.zip
-4_Layer_MCU_Datalogger_Gerbers/*
