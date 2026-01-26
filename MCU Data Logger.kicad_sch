@@ -3008,7 +3008,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 134.62) (xy 167.64 134.62)
+			(xy 161.29 133.35) (xy 167.64 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3068,7 +3068,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 137.16) (xy 167.64 137.16)
+			(xy 161.29 135.89) (xy 167.64 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3385,6 +3385,16 @@
 			(type dash)
 		)
 		(uuid "7c68eecf-33b8-46cc-abf1-1ba9b3ecc3ae")
+	)
+	(wire
+		(pts
+			(xy 161.29 139.7) (xy 167.64 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f975d47-8acf-4867-a907-df07721a0fae")
 	)
 	(wire
 		(pts
@@ -4106,16 +4116,6 @@
 		)
 		(uuid "021a51ce-bec1-4a4e-b99b-1a3d9e5fdc63")
 	)
-	(label "SCK"
-		(at 40.64 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0281bfee-a009-4a4c-92d5-a81c4ba1e97a")
-	)
 	(label "D6"
 		(at 199.39 129.54 0)
 		(effects
@@ -4125,6 +4125,26 @@
 			(justify left bottom)
 		)
 		(uuid "0b634308-87b6-425a-8700-1851460aae51")
+	)
+	(label "SCL"
+		(at 161.29 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "113f5681-4b81-4059-a923-71c01c2e56a8")
+	)
+	(label "SCL"
+		(at 45.72 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15b5b600-d6a9-4e1e-ac77-c6774b823640")
 	)
 	(label "MOSI"
 		(at 161.29 144.78 180)
@@ -4187,7 +4207,7 @@
 		(uuid "393637a3-2e77-45e1-89ae-f70dc5a549f1")
 	)
 	(label "TX"
-		(at 161.29 134.62 180)
+		(at 161.29 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4215,16 +4235,6 @@
 			(justify left bottom)
 		)
 		(uuid "448cd16f-8287-4e02-95a0-5c77c7cb307d")
-	)
-	(label "SCK"
-		(at 97.79 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "47dde12e-3813-417f-aeb2-75d5e2040e0b")
 	)
 	(label "D2"
 		(at 223.52 50.8 0)
@@ -4266,7 +4276,7 @@
 		)
 		(uuid "68779438-78e3-48e3-946a-090faa97d29d")
 	)
-	(label "SCK"
+	(label "SCL"
 		(at 193.04 81.28 180)
 		(effects
 			(font
@@ -4306,15 +4316,19 @@
 		)
 		(uuid "7e5fea20-c524-4f75-9bf8-ff72b11baf5f")
 	)
-	(label "Vcc"
-		(at 270.51 38.1 180)
+
+	(label "SCL"
+		(at 83.82 133.35 0)
+>>>>>>> 2layers
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+
+			(justify left bottom)
 		)
-		(uuid "9110d5b6-2f5f-41bc-974c-2077770bebe1")
+		(uuid "8b6aa2e0-9c1e-43ea-ac40-d29d9503ebf7")
+>>>>>>> 2layers
 	)
 	(label "D8"
 		(at 193.04 45.72 180)
@@ -4357,6 +4371,26 @@
 		(uuid "a24829ea-c648-48fd-a492-db32b4715656")
 	)
 	(label "SCK"
+		(at 161.29 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5b37107-1466-4d1d-8451-300f7f57ce93")
+	)
+	(label "SCL"
+		(at 40.64 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7b7e548-950b-4ac8-8960-fb76a731793f")
+	)
+	(label "SCK"
 		(at 193.04 58.42 180)
 		(effects
 			(font
@@ -4365,16 +4399,6 @@
 			(justify right bottom)
 		)
 		(uuid "a91fc4ed-f2b8-44db-96ca-96f45402b945")
-	)
-	(label "SCK"
-		(at 161.29 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b2ef31d3-61f7-435a-93d4-fb8a39aa0d57")
 	)
 	(label "D3"
 		(at 223.52 53.34 0)
@@ -4395,6 +4419,16 @@
 			(justify right bottom)
 		)
 		(uuid "b7860208-35d6-4299-835d-90ff989572cc")
+	)
+	(label "SCL"
+		(at 97.79 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b84f840b-5ae2-4b86-9313-52a3a44df64b")
 	)
 	(label "MISO"
 		(at 161.29 142.24 180)
@@ -4435,16 +4469,6 @@
 			(justify right bottom)
 		)
 		(uuid "c522e8da-1436-4620-b10f-c8a258dd40ec")
-	)
-	(label "SCK"
-		(at 45.72 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cf6c76f4-4171-4a95-86ff-adc4ac76c3e5")
 	)
 	(label "SDA"
 		(at 83.82 130.81 0)
@@ -4495,16 +4519,6 @@
 			(justify left bottom)
 		)
 		(uuid "db47ba79-adda-4455-a991-64d84a0ef21b")
-	)
-	(label "SCK"
-		(at 83.82 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "df29f4a4-b983-42d7-a81d-fec62d178d33")
 	)
 	(label "RESET"
 		(at 161.29 147.32 180)
@@ -4577,7 +4591,7 @@
 		(uuid "fd86f8fb-5e15-41e6-ab52-0f596cec58a1")
 	)
 	(label "RX"
-		(at 161.29 137.16 180)
+		(at 161.29 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7781,18 +7795,8 @@
 			)
 		)
 		(pin "RX" input
-			(at 167.64 137.16 180)
+			(at 167.64 135.89 180)
 			(uuid "9229dfc0-5a19-4163-b3cb-e5db3180af93")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SCK" passive
-			(at 167.64 129.54 180)
-			(uuid "c36d3bd7-5d87-4643-9ae3-dbac53aba406")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7811,7 +7815,7 @@
 			)
 		)
 		(pin "TX" output
-			(at 167.64 134.62 180)
+			(at 167.64 133.35 180)
 			(uuid "396fb32f-c223-4797-a15f-4fca243c0d03")
 			(effects
 				(font
@@ -7823,6 +7827,26 @@
 		(pin "Vcc" passive
 			(at 167.64 119.38 180)
 			(uuid "cf55ec34-148d-4591-9cb9-90a3222bbdbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" passive
+			(at 167.64 129.54 180)
+			(uuid "ec73095a-d962-48f7-9801-90b40f0c9545")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" passive
+			(at 167.64 139.7 180)
+			(uuid "39421822-40d6-4798-a39c-d47dbab825cf")
 			(effects
 				(font
 					(size 1.27 1.27)
