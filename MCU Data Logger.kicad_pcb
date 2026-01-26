@@ -143,7 +143,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "MCU_Datalogger_Gerbers/")
+			(outputdirectory "4_Layer_MCU_Datalogger_Gerbers/")
 		)
 	)
 	(property "project_name" "MCU Datalogger with memory and clock")
@@ -7330,7 +7330,7 @@
 	(footprint "Symbol:KiCad-Logo2_5mm_SilkScreen"
 		(layer "B.Cu")
 		(uuid "f7d8142b-6395-4add-b316-cf16ff494f52")
-		(at 162.832 52.85 180)
+		(at 162.65 69.2 180)
 		(descr "KiCad Logo")
 		(tags "Logo KiCad")
 		(property "Reference" "REF**"
@@ -8143,7 +8143,7 @@
 		)
 	)
 	(gr_text "Data Logger with \nthe ATMega328P.\n"
-		(at 216.2 71.35 0)
+		(at 172.7 77.4 0)
 		(layer "B.SilkS")
 		(uuid "324fe762-8ccd-4742-94e0-6f9a25bec9d1")
 		(effects
@@ -8156,7 +8156,7 @@
 		)
 	)
 	(gr_text "- 2Mbit EEPROM\n- RTC\n- I2C, SPI, GPIOs"
-		(at 220 82.2 0)
+		(at 172.6 86.35 0)
 		(layer "B.SilkS")
 		(uuid "73a30dab-c7dc-45cf-a488-cf78b6a8081b")
 		(effects
@@ -8168,82 +8168,10 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "None"
-		(at 140.310427 119.605 0)
-		(layer "User.1")
-		(uuid "04300368-2fdf-44c2-860b-45d8d4cc2d90")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Conectores laterales de tarjeta: "
-		(at 100.939 127.519 0)
-		(layer "User.1")
-		(uuid "4ee2b5f4-b80b-4716-8c79-635869f77560")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
 	(gr_text "0,3000 mm"
-		(at 212.624707 115.648 0)
+		(at 212.985707 113.658 0)
 		(layer "User.1")
-		(uuid "517380b1-8a43-4a3b-bdf5-555556dc1f98")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "No"
-		(at 140.310427 127.519 0)
-		(layer "User.1")
-		(uuid "6079f983-a88d-4ab0-8e14-3ddc53ee7f93")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "1,6000 mm"
-		(at 212.624707 107.734 0)
-		(layer "User.1")
-		(uuid "64efaef0-7e61-4758-af6b-b18614f9a8de")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Pista/espaciado mínimo: "
-		(at 100.939 115.648 0)
-		(layer "User.1")
-		(uuid "68ffa451-78cf-4d10-8245-5fad358577bf")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "No"
-		(at 140.310427 123.562 0)
-		(layer "User.1")
-		(uuid "6cb96f62-971b-4b23-bff3-7c2db56e34f6")
+		(uuid "276812b8-38b5-4258-9948-bf0f5f1a2fbc")
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -8253,177 +8181,9 @@
 		)
 	)
 	(gr_text "Cotas generales de la placa: "
-		(at 100.939 111.691 0)
+		(at 101.3 109.701 0)
 		(layer "User.1")
-		(uuid "6dc6b76c-d64a-4321-9734-20c7320e4660")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text ""
-		(at 212.624707 111.691 0)
-		(layer "User.1")
-		(uuid "7a02573e-0987-4aed-8cb5-ec983bf0dfad")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "No"
-		(at 212.624707 123.562 0)
-		(layer "User.1")
-		(uuid "7ba18ae1-0d62-4817-bb12-fe87d38c9bed")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text ""
-		(at 174.467565 111.691 0)
-		(layer "User.1")
-		(uuid "7cac7ec5-42d8-410c-887c-d8333320e219")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Terminación de cobre: "
-		(at 100.939 119.605 0)
-		(layer "User.1")
-		(uuid "850bcd9c-2050-41c5-a4d0-7663ad0c0716")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Bordes de la placa revestidos: "
-		(at 174.467565 123.562 0)
-		(layer "User.1")
-		(uuid "999aaffd-fa60-4866-9d52-f8af5fbf7712")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Diámetro mínimo de orificio: "
-		(at 174.467565 115.648 0)
-		(layer "User.1")
-		(uuid "a3cdae98-2573-459b-8c3e-c46f69fef7c8")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Control de impedancia: "
-		(at 174.467565 119.605 0)
-		(layer "User.1")
-		(uuid "a68d4293-8813-4dcf-8050-4199a5c837a7")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "No"
-		(at 212.624707 119.605 0)
-		(layer "User.1")
-		(uuid "bfcd0c9d-3e46-45b2-b909-3c84424a7311")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "CARACTERÍSTICAS DE LA PLACA"
-		(at 100.189 102.24 0)
-		(layer "User.1")
-		(uuid "c2be4473-0c82-4b05-b1dc-4439a786a377")
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.4)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "48,0840 mm x 32,7540 mm"
-		(at 140.310427 111.691 0)
-		(layer "User.1")
-		(uuid "c3747623-e602-4ed2-8b8c-a89d787788d4")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Número de capas de cobre: "
-		(at 100.939 107.734 0)
-		(layer "User.1")
-		(uuid "e818f30b-27d4-48ce-8d79-d7507a0108fa")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "0,2000 mm / 0,0000 mm"
-		(at 140.310427 115.648 0)
-		(layer "User.1")
-		(uuid "ee3608f8-89ab-4d8f-8175-ddc4527baa58")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "2"
-		(at 140.310427 107.734 0)
-		(layer "User.1")
-		(uuid "f1651b97-07f8-46f1-aa06-1fd5c6a0dabe")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.2)
-			)
-			(justify left top)
-		)
-	)
-	(gr_text "Grosor de la placa: "
-		(at 174.467565 107.734 0)
-		(layer "User.1")
-		(uuid "f1cfdc65-ae2b-4ad7-b0f3-00c6aaac6ceb")
+		(uuid "2a0c9a2e-308d-4611-b839-a7484a99de0e")
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -8433,9 +8193,249 @@
 		)
 	)
 	(gr_text "Pads almena: "
-		(at 100.939 123.562 0)
+		(at 101.3 121.572 0)
 		(layer "User.1")
-		(uuid "ff0a49f5-3ecc-4716-b7dc-cb011335397a")
+		(uuid "2a14af85-1e63-445d-8be4-2b3f73129fcc")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 140.671427 125.529 0)
+		(layer "User.1")
+		(uuid "2e741839-cb5e-4c37-9b73-1da199cb5451")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Número de capas de cobre: "
+		(at 101.3 105.744 0)
+		(layer "User.1")
+		(uuid "2f45750e-2274-4ac1-9a7f-e5e8284cd6f4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "1,6000 mm"
+		(at 212.985707 105.744 0)
+		(layer "User.1")
+		(uuid "36b7920e-a953-4e10-81e6-ce1b2591aa77")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 140.671427 121.572 0)
+		(layer "User.1")
+		(uuid "4332be00-cf87-48ff-8739-2c5b800d27c9")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Grosor de la placa: "
+		(at 174.828565 105.744 0)
+		(layer "User.1")
+		(uuid "44693a2c-9bc1-4de1-95c8-5a9d993688d9")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text ""
+		(at 174.828565 109.701 0)
+		(layer "User.1")
+		(uuid "45d47f80-1825-498f-a325-131c7b0d497e")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Pista/espaciado mínimo: "
+		(at 101.3 113.658 0)
+		(layer "User.1")
+		(uuid "4b50ead8-3ba5-43a8-8fd8-a5fdc1bb0e81")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "48,0840 mm x 32,7540 mm"
+		(at 140.671427 109.701 0)
+		(layer "User.1")
+		(uuid "63704187-98cc-4faf-ba9b-149d3bcc168a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "None"
+		(at 140.671427 117.615 0)
+		(layer "User.1")
+		(uuid "66ddf2de-cfd1-43e4-b81a-3978413d10c0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "CARACTERÍSTICAS DE LA PLACA"
+		(at 100.55 100.25 0)
+		(layer "User.1")
+		(uuid "75efc051-2124-49d0-8036-4df1ab47016a")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Diámetro mínimo de orificio: "
+		(at 174.828565 113.658 0)
+		(layer "User.1")
+		(uuid "787d7eec-1f3c-4156-96f7-20ebb20ff9eb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Terminación de cobre: "
+		(at 101.3 117.615 0)
+		(layer "User.1")
+		(uuid "78a7cd9c-8f62-4da2-ad52-aa01edebe82d")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Conectores laterales de tarjeta: "
+		(at 101.3 125.529 0)
+		(layer "User.1")
+		(uuid "81078108-54c8-4829-ad4f-19110c3ad485")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "0,2000 mm / 0,0000 mm"
+		(at 140.671427 113.658 0)
+		(layer "User.1")
+		(uuid "96b67675-d3ae-44f5-bb4d-10a217618a31")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 212.985707 117.615 0)
+		(layer "User.1")
+		(uuid "a0e0868c-861a-491b-8251-a82d50b4db76")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text ""
+		(at 212.985707 109.701 0)
+		(layer "User.1")
+		(uuid "bbaac288-1ff3-43cd-9573-01b6698658b2")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Bordes de la placa revestidos: "
+		(at 174.828565 121.572 0)
+		(layer "User.1")
+		(uuid "c2045c86-de97-47c2-81b6-2a1180e2efd4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Control de impedancia: "
+		(at 174.828565 117.615 0)
+		(layer "User.1")
+		(uuid "ce2a597d-f8a7-4c86-af63-e3aaf6c60f4c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "4"
+		(at 140.671427 105.744 0)
+		(layer "User.1")
+		(uuid "d072e1bb-4c7c-4bd2-96b4-5a8078d49e36")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 212.985707 121.572 0)
+		(layer "User.1")
+		(uuid "ea07e961-2651-4326-b25e-19a1605359f8")
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -13190,19 +13190,19 @@
 		)
 	)
 	(group "group-boardCharacteristics"
-		(uuid "b1c82497-01e9-4111-b7e2-0795da624ab6")
-		(members "04300368-2fdf-44c2-860b-45d8d4cc2d90" "4ee2b5f4-b80b-4716-8c79-635869f77560"
-			"517380b1-8a43-4a3b-bdf5-555556dc1f98" "6079f983-a88d-4ab0-8e14-3ddc53ee7f93"
-			"64efaef0-7e61-4758-af6b-b18614f9a8de" "68ffa451-78cf-4d10-8245-5fad358577bf"
-			"6cb96f62-971b-4b23-bff3-7c2db56e34f6" "6dc6b76c-d64a-4321-9734-20c7320e4660"
-			"7a02573e-0987-4aed-8cb5-ec983bf0dfad" "7ba18ae1-0d62-4817-bb12-fe87d38c9bed"
-			"7cac7ec5-42d8-410c-887c-d8333320e219" "850bcd9c-2050-41c5-a4d0-7663ad0c0716"
-			"999aaffd-fa60-4866-9d52-f8af5fbf7712" "a3cdae98-2573-459b-8c3e-c46f69fef7c8"
-			"a68d4293-8813-4dcf-8050-4199a5c837a7" "bfcd0c9d-3e46-45b2-b909-3c84424a7311"
-			"c2be4473-0c82-4b05-b1dc-4439a786a377" "c3747623-e602-4ed2-8b8c-a89d787788d4"
-			"e818f30b-27d4-48ce-8d79-d7507a0108fa" "ee3608f8-89ab-4d8f-8175-ddc4527baa58"
-			"f1651b97-07f8-46f1-aa06-1fd5c6a0dabe" "f1cfdc65-ae2b-4ad7-b0f3-00c6aaac6ceb"
-			"ff0a49f5-3ecc-4716-b7dc-cb011335397a"
+		(uuid "2e55c677-9abf-4cf7-98f5-945829f19bf1")
+		(members "276812b8-38b5-4258-9948-bf0f5f1a2fbc" "2a0c9a2e-308d-4611-b839-a7484a99de0e"
+			"2a14af85-1e63-445d-8be4-2b3f73129fcc" "2e741839-cb5e-4c37-9b73-1da199cb5451"
+			"2f45750e-2274-4ac1-9a7f-e5e8284cd6f4" "36b7920e-a953-4e10-81e6-ce1b2591aa77"
+			"4332be00-cf87-48ff-8739-2c5b800d27c9" "44693a2c-9bc1-4de1-95c8-5a9d993688d9"
+			"45d47f80-1825-498f-a325-131c7b0d497e" "4b50ead8-3ba5-43a8-8fd8-a5fdc1bb0e81"
+			"63704187-98cc-4faf-ba9b-149d3bcc168a" "66ddf2de-cfd1-43e4-b81a-3978413d10c0"
+			"75efc051-2124-49d0-8036-4df1ab47016a" "787d7eec-1f3c-4156-96f7-20ebb20ff9eb"
+			"78a7cd9c-8f62-4da2-ad52-aa01edebe82d" "81078108-54c8-4829-ad4f-19110c3ad485"
+			"96b67675-d3ae-44f5-bb4d-10a217618a31" "a0e0868c-861a-491b-8251-a82d50b4db76"
+			"bbaac288-1ff3-43cd-9573-01b6698658b2" "c2045c86-de97-47c2-81b6-2a1180e2efd4"
+			"ce2a597d-f8a7-4c86-af63-e3aaf6c60f4c" "d072e1bb-4c7c-4bd2-96b4-5a8078d49e36"
+			"ea07e961-2651-4326-b25e-19a1605359f8"
 		)
 	)
 	(embedded_fonts no)
