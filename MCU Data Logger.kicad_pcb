@@ -7331,7 +7331,7 @@
 	(footprint "Symbol:KiCad-Logo2_5mm_SilkScreen"
 		(layer "B.Cu")
 		(uuid "f7d8142b-6395-4add-b316-cf16ff494f52")
-		(at 200.79 69.98 180)
+		(at 161.25 68.27 180)
 		(descr "KiCad Logo")
 		(tags "Logo KiCad")
 		(property "Reference" "REF**"
@@ -8144,7 +8144,7 @@
 		)
 	)
 	(gr_text "Data Logger with \nthe ATMega328P.\n"
-		(at 209.76 78.32 0)
+		(at 170.62 76.58 0)
 		(layer "B.SilkS")
 		(uuid "324fe762-8ccd-4742-94e0-6f9a25bec9d1")
 		(effects
@@ -8157,7 +8157,7 @@
 		)
 	)
 	(gr_text "- 2Mbit EEPROM\n- RTC\n- I2C, SPI, GPIOs"
-		(at 212.56 89.02 0)
+		(at 171.01 86.15 0)
 		(layer "B.SilkS")
 		(uuid "73a30dab-c7dc-45cf-a488-cf78b6a8081b")
 		(effects
