@@ -1,50 +1,45 @@
 # =========================
-# KiCad - Backups y cache
+# OS junk
 # =========================
-
 .DS_Store
-
-# Carpeta de backups (tu caso)
-2_Layer_MCU_Datalogger_Gerbers/*
-MCU Data Logger-backups/*
-4_Layer_MCU_Datalogger_Gerbers/*
-
-# Cache de footprint info (KiCad)
-fp-info-cache
-
-# (Opcional pero recomendado) cualquier carpeta "backups" de KiCad
-*backups*/
-*-backups/
+Thumbs.db
+desktop.ini
 
 # =========================
-# KiCad - temporales comunes
+# KiCad - locks / temporales / backups
 # =========================
+*.lck
+~*.lck
+
+*.tmp
+*.bak
+*.bck
 *.kicad_prl
 *.kicad_pro-bak
 *.kicad_sch-bak
 *.kicad_pcb-bak
-*.bak
-*.tmp
-*.bck
+
+# Cache / user files
+.fp-info-cache
+fp-info-cache
+
+# Schematic cache/rescue (según versiones/proyectos)
+*-cache.lib
+*-cache.kicad_sym
+*-rescue.lib
+*-rescue.kicad_sym
+
+# Backups folders (genérico + tu caso)
+MCU Data Logger-backups/
+**/*-backups/
+**/*backups*/
+
+# Backups comprimidos (si no querés versionarlos)
+*.zip
 
 # =========================
-# (Opcional) Gerbers / Outputs
+# Outputs / Gerbers (recomendado NO versionarlos)
 # =========================
-# Si NO querés subir gerbers al repo:
-2_Layer_MCU_Datalogger_Gerbers/
-*.gbr
-*.drl
-*.gko
-*.gm1
-*.gml
-*.gtl
-*.gbl
-*.gts
-*.gbs
-*.gto
-*.gbo
-*.g2l
-*.g3l
-*.g2
-*.g3
-*.zip
+2_Layer_MCU_Datalogger_Gerbers/*
+4_Layer_MCU_Datalogger_Gerbers/*
+

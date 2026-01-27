@@ -4246,6 +4246,16 @@
 		)
 		(uuid "4dcdf7ad-3c3d-4eae-ab57-eda9a513c428")
 	)
+	(label "Vcc"
+		(at 270.51 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52a5a25c-cedb-4c6a-be86-6e3e0b6d9b80")
+	)
 	(label "D5"
 		(at 199.39 127 0)
 		(effects
@@ -4316,19 +4326,15 @@
 		)
 		(uuid "7e5fea20-c524-4f75-9bf8-ff72b11baf5f")
 	)
-
 	(label "SCL"
 		(at 83.82 133.35 0)
->>>>>>> 2layers
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-
 			(justify left bottom)
 		)
 		(uuid "8b6aa2e0-9c1e-43ea-ac40-d29d9503ebf7")
->>>>>>> 2layers
 	)
 	(label "D8"
 		(at 193.04 45.72 180)
